@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { createLogger, format, transports, addColors } from "winston";
 import env from "../config/env.config.js";
+import { createLogger, format, transports, addColors } from "winston";
 
 const { combine, timestamp, printf, colorize, errors } = format;
 
